@@ -1,0 +1,167 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #ffffff;
+  color: #222;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 60px;
+  border-bottom: 1px solid #eee;
+}
+
+.header nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #444;
+}
+
+/* SHOWCASE */
+.showcase {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 80vh;
+  padding: 40px;
+  gap: 40px;
+}
+
+.image img {
+  width: 220px;
+  animation: float 4s ease-in-out infinite;
+}
+
+.content {
+  max-width: 400px;
+  text-align: center;
+}
+
+.content h2 {
+  margin-bottom: 15px;
+}
+
+.content button {
+  margin-top: 20px;
+  padding: 10px 25px;
+  border: none;
+  background: black;
+  color: white;
+  cursor: pointer;
+}
+
+/* FOOTER */
+.footer {
+  padding: 20px;
+  text-align: center;
+  border-top: 1px solid #eee;
+}
+
+.footer .social a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #555;
+}
+
+/* ANIMATION */
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+  100% { transform: translateY(0); }
+}
+
+/* =========================
+   RESPONSIVE TABLET
+========================= */
+@media (max-width: 1024px) {
+  .header {
+    padding: 20px 30px;
+  }
+
+  .image img {
+    width: 180px;
+  }
+
+  .content {
+    max-width: 340px;
+  }
+}
+
+/* =========================
+   RESPONSIVE MOBILE
+========================= */
+@media (max-width: 768px) {
+
+  /* HEADER */
+  .header {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .header nav a {
+    margin: 0 10px;
+  }
+
+  /* SHOWCASE */
+  .showcase {
+    flex-direction: column;
+    min-height: auto;
+    padding: 30px 20px;
+  }
+
+  .image {
+    order: 1;
+  }
+
+  .content {
+    order: 2;
+    margin: 30px 0;
+  }
+
+  .image.right {
+    order: 3;
+  }
+
+  .image img {
+    width: 160px;
+  }
+
+  .content h2 {
+    font-size: 22px;
+  }
+
+  .content p {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  /* FOOTER */
+  .footer {
+    font-size: 14px;
+  }
+
+  .footer .social {
+    margin-top: 10px;
+  }
+}
+
+/* =========================
+   SMALL MOBILE
+========================= */
+@media (max-width: 480px) {
+  .image img {
+    width: 130px;
+  }
+
+  .content button {
+    width: 100%;
+  }
+}
